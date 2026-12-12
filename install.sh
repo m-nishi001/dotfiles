@@ -66,5 +66,9 @@ else
   ln -s "$PERSIST/agy" "$AGY_DIR" || warn "could not link agy config"
 fi
 
+# --- 4. git identity (GitHub noreply address; set only if unset) ---
+git config --global user.name  >/dev/null 2>&1 || git config --global user.name  "m-nishi001"
+git config --global user.email >/dev/null 2>&1 || git config --global user.email "72640984+m-nishi001@users.noreply.github.com"
+
 info "dotfiles done"
 exit 0
